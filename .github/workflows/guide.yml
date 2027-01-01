@@ -13,12 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
         with:
           repository: iptv-org/epg
           path: epg
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: '22'
       - name: Install the grabbers
@@ -32,11 +32,12 @@ jobs:
         run: |
           mkdir -p ../grab
           (cd .. && python3 build.py channels)
-          grab() { timeout 600 npm run grab --- --channels="../channels/$1.channels.xml" --output="../grab/$1.xml" --days=4 --maxConnections="$2" || echo "::warning::$1 failed"; }
+          grab() { timeout 600 npm run grab --- --channels="../channels/$1.channels.xml" --output="../grab/$1.xml" --days="${3:-4}" --maxConnections="$2" --delay="${4:-0}" || echo "::warning::$1 failed"; }
           grab bein.com 5
           grab osn.com 2
           grab shahid.mbc.net 5
-          grab elcinema.com 3
+          # elcinema answers "too many requests" (429) to anything faster: one at a time, 6 seconds apart.
+          grab elcinema.com 1 2 6000
       - name: Join and check
         run: python3 build.py join
       - name: Publish
