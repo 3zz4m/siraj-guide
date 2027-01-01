@@ -1,6 +1,6 @@
 # Coverage
 
-Built 2027-01-01 19:09 UTC
+Built 2027-01-01 19:16 UTC
 
 | Group | With a guide | Of |
 |---|---|---|
@@ -10,9 +10,9 @@ Built 2027-01-01 19:09 UTC
 | shahid | 18 | 18 |
 | osn | 15 | 16 |
 | saudi | 10 | 19 |
-| egypt | 18 | 35 |
+| egypt | 27 | 35 |
 
-- elcinema.com: its clock could not be checked today, so it was not used
+- elcinema.com: measured -300 minutes off and corrected
 
 | Channel | Guide | Source or reason |
 |---|---|---|
@@ -123,29 +123,29 @@ Built 2027-01-01 19:09 UTC
 | ROTANA CLASSIC | yes | AE1 |
 | ROTANA DRAMA | yes | AE1 |
 | ROTANA COMEDY | yes | AE1 |
-| AL OULA | no | its sources had nothing usable today |
-| AL MASRIYAH | no | its sources had nothing usable today |
+| AL OULA | yes | elc |
+| AL MASRIYAH | yes | elc |
 | DMC | yes | osn |
 | DMC DRAMA | yes | AE1 |
 | CBC | yes | AE1 |
 | CBC DRAMA | yes | AE1 |
 | CBC SOFRA | yes | AE1 |
 | EXTRA NEWS | yes | AE1 |
-| ON DRAMA | no | its sources had nothing usable today |
-| ON | no | its sources had nothing usable today |
-| AL HAYAT | no | its sources had nothing usable today |
+| ON DRAMA | yes | elc |
+| ON | yes | elc |
+| AL HAYAT | yes | elc |
 | AL HAYAT SERIES | yes | AE1 |
 | AL NAHAR | yes | AE1 |
-| AL NAHAR DRAMA | no | its sources had nothing usable today |
+| AL NAHAR DRAMA | yes | elc |
 | AL MEHWAR | yes | AE1 |
 | SADA EL BALAD | yes | AE1 |
 | SADA EL BALAD 2 | yes | AE1 |
 | SADA EL BALAD DRAMA | yes | AE1 |
-| AL KAHERA WAL NAS | no | its sources had nothing usable today |
+| AL KAHERA WAL NAS | yes | elc |
 | AL KAHERA WAL NAS 2 | yes | AE1 |
 | TEN | yes | AE1 |
-| MASPERO ZAMAN | no | its sources had nothing usable today |
-| NILE DRAMA | no | its sources had nothing usable today |
+| MASPERO ZAMAN | yes | elc |
+| NILE DRAMA | yes | elc |
 | NILE CINEMA | yes | AE1 |
 | NILE LIFE | yes | AE1 |
 | NILE TV | yes | AE1 |
