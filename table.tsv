@@ -1,0 +1,142 @@
+bein.sports.1	bein	beIN SPORTS 1|beIN SPORT 1|بي ان سبورت 1|بي إن سبورتس 1	bein:sports#1|BEIN1:beIN_SPORTS1_DIGITAL_Mono_EN.bein|BEIN1:beIN_SPORTS1_DIGITAL_Mono_AR.bein
+bein.sports.2	bein	beIN SPORTS 2|beIN SPORT 2|بي ان سبورت 2|بي إن سبورتس 2	bein:beINSports2.qa@MENA|BEIN1:beIN_SPORTS2_DIGITAL_Mono_EN.bein|BEIN1:beIN_SPORTS2_DIGITAL_Mono_AR.bein
+bein.sports.3	bein	beIN SPORTS 3|beIN SPORT 3|بي ان سبورت 3|بي إن سبورتس 3	bein:beINSports3.qa@MENA|BEIN1:beIN_SPORTS3_DIGITAL_Mono_EN.bein|BEIN1:beIN_SPORTS3_DIGITAL_Mono_AR.bein
+bein.sports.4	bein	beIN SPORTS 4|beIN SPORT 4|بي ان سبورت 4|بي إن سبورتس 4	bein:beINSports4.qa@MENA|BEIN1:beIN_SPORTS4_DIGITAL_Mono_EN.bein|BEIN1:beIN_SPORTS4_DIGITAL_Mono_AR.bein
+bein.sports.5	bein	beIN SPORTS 5|beIN SPORT 5|بي ان سبورت 5|بي إن سبورتس 5	bein:beINSports5.qa@MENA|BEIN1:beIN_SPORTS5_DIGITAL_Mono_EN.bein|BEIN1:beIN_SPORTS5_DIGITAL_Mono_AR.bein
+bein.sports.6	bein	beIN SPORTS 6|beIN SPORT 6|بي ان سبورت 6|بي إن سبورتس 6	bein:beINSports6.qa@MENA|BEIN1:beIN_SPORTS66_DIGITAL_Mono-01_EN.bein|BEIN1:beIN_SPORTS6_DIGITAL_Mono-d-1_AR.bein
+bein.sports.7	bein	beIN SPORTS 7|beIN SPORT 7|بي ان سبورت 7|بي إن سبورتس 7	bein:beINSports7.qa@MENA|BEIN1:beIN_SPORTS7_DIGITAL_Mono_EN.bein|BEIN1:beIN_SPORTS7_DIGITAL_Mono_AR.bein
+bein.sports.8	bein	beIN SPORTS 8|beIN SPORT 8|بي ان سبورت 8|بي إن سبورتس 8	bein:beINSports8.qa@MENA|BEIN1:logos-_beINSPORTS8_EN.bein|BEIN1:logos-_beINSPORTS8_AR.bein
+bein.sports.9	bein	beIN SPORTS 9|beIN SPORT 9|بي ان سبورت 9|بي إن سبورتس 9	bein:beINSports9.qa@MENA|BEIN1:logos-_beINSPORTS9_EN.bein|BEIN1:logos-_beINSPORTS9_AR.bein
+bein.sports.en.1	bein	beIN SPORTS EN 1|beIN SPORTS ENGLISH 1|beIN SPORTS 1 EN|beIN SPORTS 1 ENGLISH	bein:sports#12|BEIN1:beIN_SPORTS1_ENGLISH_Digital_Mono_EN.bein
+bein.sports.en.2	bein	beIN SPORTS EN 2|beIN SPORTS ENGLISH 2|beIN SPORTS 2 EN|beIN SPORTS 2 ENGLISH	bein:sports#13|BEIN1:beIN_SPORTS2_ENGLISH_Digital_Mono_EN.bein
+bein.sports.fr.1	bein	beIN SPORTS FR 1|beIN SPORTS FRENCH 1|beIN SPORTS 1 FR|beIN SPORTS 1 FRENCH	bein:sports#14|BEIN1:beIN_SPORTS1_FRENCH_Digital_Mono_EN.bein
+bein.sports.fr.2	bein	beIN SPORTS FR 2|beIN SPORTS FRENCH 2|beIN SPORTS 2 FR|beIN SPORTS 2 FRENCH	bein:sports#15|BEIN1:beIN_SPORTS2_FRENCH_Digital_Mono_EN.bein
+bein.sports.news	bein	beIN SPORTS NEWS|beIN SPORT NEWS|بي ان سبورت الاخبارية	bein:sports#10
+bein.movies.1	bein	beIN MOVIES 1|beIN MOVIES PREMIERE|beIN MOVIES 1 PREMIERE	bein:beINMovies1Premiere.qa@SD
+bein.movies.2	bein	beIN MOVIES 2|beIN MOVIES ACTION|beIN MOVIES 2 ACTION	bein:beINMovies2Action.qa@SD
+bein.movies.3	bein	beIN MOVIES 3|beIN MOVIES DRAMA|beIN MOVIES 3 DRAMA	bein:beINMovies3Drama.qa@SD
+bein.movies.4	bein	beIN MOVIES 4|beIN MOVIES FAMILY|beIN MOVIES 4 FAMILY	bein:beINMovies4Family.qa@SD
+bein.series.1	bein	beIN SERIES 1|beIN SERIES HD 1	bein:beINSeries1.qa@SD
+bein.series.2	bein	beIN SERIES 2|beIN SERIES HD 2	bein:beINSeries2.qa@SD
+bein.drama	bein	beIN DRAMA|بي ان دراما	bein:beINDrama.qa@SD
+bein.gourmet	bein	beIN GOURMET	bein:beINGourmet.qa@SD
+bein.junior	bein	beJUNIOR|beIN JUNIOR	bein:BeJunior.qa@SD
+baraem	bein	BARAEM|براعم	bein:Baraem.qa@SD
+jeem	bein	JEEM|JEEM TV|تلفزيون ج	bein:JeemTV.qa@SD
+fatafeat	bein	FATAFEAT|فتافيت	bein:Fatafeat.ae@SD|osn:Fatafeat.ae@SD
+star.action	bein	STAR ACTION|FOX ACTION MOVIES	bein:BEINStarAction.qa@SD
+star.world	bein	STAR WORLD|FOX	bein:StarWorldMiddleEast.ae@SD
+alkass.1	alkass	ALKASS 1|AL KASS 1|ALKASS One|AL KASS One|الكأس 1|ALKASS SPORTS 1	bein:AlkassOne.qa@SD
+alkass.2	alkass	ALKASS 2|AL KASS 2|ALKASS Two|AL KASS Two|الكأس 2|ALKASS SPORTS 2	bein:AlkassTwo.qa@SD
+alkass.3	alkass	ALKASS 3|AL KASS 3|ALKASS Three|AL KASS Three|الكأس 3|ALKASS SPORTS 3	bein:AlkassThree.qa@SD
+alkass.4	alkass	ALKASS 4|AL KASS 4|ALKASS Four|AL KASS Four|الكأس 4|ALKASS SPORTS 4	bein:AlkassFour.qa@SD
+alkass.5	alkass	ALKASS 5|AL KASS 5|ALKASS Five|AL KASS Five|الكأس 5|ALKASS SPORTS 5	bein:AlkassFive.qa@SD
+alkass.6	alkass	ALKASS 6|AL KASS 6|ALKASS Six|AL KASS Six|الكأس 6|ALKASS SPORTS 6	bein:AlkassSix.qa@SD
+alkass.7	alkass	ALKASS 7|AL KASS 7|ALKASS Seven|AL KASS Seven|الكأس 7|ALKASS SPORTS 7	bein:AlkassSeven.qa@SD
+mbc.1	mbc	MBC 1|MBC|ام بي سي 1	shahid:MBC1.ae@SD|osn:MBC1.ae@SD|AE1:MBC.1.ae
+mbc.2	mbc	MBC 2|ام بي سي 2	shahid:MBC2.ae@SD|AE1:MBC.2.ae
+mbc.3	mbc	MBC 3|ام بي سي 3	shahid:MBC3.ae@SD|osn:MBC3.ae@SD
+mbc.4	mbc	MBC 4|ام بي سي 4	shahid:MBC4.ae@SD|AE1:MBC.4.ae
+mbc.5	mbc	MBC 5|ام بي سي 5	shahid:MBC5.ae@SD|osn:MBC5.ae@SD
+mbc.action	mbc	MBC ACTION|ام بي سي اكشن	shahid:MBCAction.ae@SD|AE1:MBC.Action.ae
+mbc.max	mbc	MBC MAX|ام بي سي ماكس	shahid:MBCMax.ae@SD
+mbc.bollywood	mbc	MBC BOLLYWOOD|ام بي سي بوليود	shahid:MBCBollywood.ae@SD
+mbc.drama	mbc	MBC DRAMA|ام بي سي دراما	shahid:MBCDrama.ae@SD|osn:MBCDrama.ae@SD
+mbc.plus.drama	mbc	MBC + DRAMA|MBC PLUS DRAMA|MBC DRAMA PLUS|MBC DRAMA +	shahid:MBCPlusDrama.sa@SD|osn:MBCPlusDrama.sa@SD
+mbc.masr.1	mbc	MBC MASR|MBC MASR 1|MBC MISR|ام بي سي مصر	shahid:MBCMasr.eg@SD|osn:MBCMasr.eg@SD
+mbc.masr.2	mbc	MBC MASR 2|MBC MISR 2|ام بي سي مصر 2	shahid:MBCMasr2.eg@SD|osn:MBCMasr2.eg@SD
+mbc.masr.drama	mbc	MBC MASR DRAMA|MBC MISR DRAMA|ام بي سي مصر دراما	shahid:MBCMasrDrama.sa@SD
+mbc.iraq	mbc	MBC IRAQ|ام بي سي العراق	shahid:MBCIraq.iq@SD|osn:MBCIraq.iq@SD
+mbc.persia	mbc	MBC PERSIA	shahid:MBCPersia.ae@SD
+mbc.mood	mbc	MBC MOOD	osn:MBCMood.sa@HD
+alarabiya	mbc	AL ARABIYA|ALARABIYA|العربية	shahid:Alarabiya.ae@SD|osn:AlarabiyaPortrait.ae@SD
+alarabiya.business	mbc	AL ARABIYA BUSINESS|العربية بزنس	shahid:AlArabiyaBusiness.ae@SD
+alhadath	mbc	AL HADATH|ALHADATH|الحدث	shahid:AlHadath.sa@SD|osn:AlHadath.sa@SD
+shahid.tash	shahid	TASH|TASH CHANNEL|طاش	shahid:TashChannel.sa@SD
+shahid.nasser	shahid	NASSER AL QASSABI|ناصر القصبي	shahid:NasserAlQassabi.sa@SD
+shahid.kabeer	shahid	EL KEBEER AWI|AL KABEER AWI|الكبير اوي	shahid:ElKebeerAwiChannel.sa@SD
+shahid.asouf	shahid	AL ASOUF|العاصوف	shahid:AlAsoufChannel.sa@SD
+shahid.masrah.masr	shahid	MASRAH MASR|مسرح مصر	shahid:MasrahMasrChannel.sa@SD
+shahid.leba	shahid	EL LEBA|اللعبة	shahid:ElLebaChannel.sa@SD
+shahid.jak	shahid	JAK AL ELM|جاك العلم	shahid:JakAlElmChannel.sa@SD
+shahid.aflam	shahid	SHAHID AFLAM	shahid:Aflam.sa@SD
+shahid.asharq	shahid	ASHARQ|ASHARQ NEWS|الشرق للاخبار	shahid:AsharqNews.sa@SD
+shahid.asharq.discovery	shahid	ASHARQ DISCOVERY|الشرق ديسكفري	shahid:AsharqDiscovery.sa@SD
+shahid.asharq.doc	shahid	ASHARQ DOCUMENTARY|الشرق الوثائقية	shahid:AsharqDocumentary.sa@SD
+shahid.bab	shahid	BAB AL HARA|باب الحارة	shahid:BabAlHara.sa@SD
+shahid.fairuz	shahid	FAIRUZ|فيروز	shahid:Fairuz.sa@HD
+shahid.maraya	shahid	MARAYA|مرايا	shahid:Maraya.sa@HD
+shahid.movies.action	shahid	SHAHID MOVIES ACTION	shahid:MoviesAction.sa@SD
+shahid.movies.thriller	shahid	SHAHID MOVIES THRILLER	shahid:MoviesThriller.sa@SD
+shahid.rabeh	shahid	RABEH SAQER|رابح صقر	shahid:RabehSaqer.sa@HD
+shahid.awsn	shahid	AWSN	shahid:AWSN.sa@SD
+osn.one	osn	OSN ONE|OSN TV ONE|OSNtv ONE	osn:OSNtvOne.ae@SD
+osn.crime	osn	OSN CRIME|OSN TV CRIME|OSNtv CRIME	osn:OSNtvCrime.ae@SD
+osn.documentary	osn	OSN DOCUMENTARY|OSN TV DOCUMENTARY|OSNtv DOCUMENTARY	osn:OSNtvDocumentary.ae@SD
+osn.now	osn	OSN NOW|OSN TV NOW|OSNtv NOW	osn:OSNtvNow.ae@SD
+osn.popup	osn	OSN POP UP|OSN TV POP UP|OSNtv POP UP	osn:OSNtvPopUp.ae@SD
+osn.comedy	osn	OSN COMEDY|OSN TV COMEDY|OSNtv COMEDY	osn:OSNComedy.ae@SD
+osn.kids	osn	OSN KIDS|OSN TV KIDS|OSNtv KIDS	osn:OSNKids.ae@SD
+osn.mezze	osn	OSN MEZZE|OSN TV MEZZE|OSNtv MEZZE	osn:OSNMezze.ae@SD
+osn.movies.action	osn	OSN MOVIES ACTION|OSN TV MOVIES ACTION|OSNtv MOVIES ACTION	osn:OSNMoviesAction.ae@SD
+osn.movies.hollywood	osn	OSN MOVIES HOLLYWOOD|OSN TV MOVIES HOLLYWOOD|OSNtv MOVIES HOLLYWOOD	osn:OSNMoviesHollywood.ae@SD
+osn.movies.premiere	osn	OSN MOVIES PREMIERE|OSN TV MOVIES PREMIERE|OSNtv MOVIES PREMIERE	osn:OSNMoviesPremiere.ae@SD
+osn.showcase	osn	OSN SHOWCASE|OSN TV SHOWCASE|OSNtv SHOWCASE	osn:OSNShowcase.ae@SD
+osn.showcase.classics	osn	OSN SHOWCASE CLASSICS|OSN TV SHOWCASE CLASSICS|OSNtv SHOWCASE CLASSICS	osn:OSNtvShowcaseClassicsEn.sa
+osn.yahala	osn	OSN YAHALA|OSN TV YAHALA|OSNtv YAHALA|OSN YA HALA|OSN TV YA HALA|OSNtv YA HALA	osn:OSNYahala.ae@SD
+osn.yahala.aflam	osn	OSN YAHALA AFLAM|OSN TV YAHALA AFLAM|OSNtv YAHALA AFLAM|OSN YA HALA AFLAM|OSN TV YA HALA AFLAM|OSNtv YA HALA AFLAM	osn:OSNYahalaAflam.ae@SD
+osn.yahala.bilarabi	osn	OSN YAHALA BIL ARABI|OSN TV YAHALA BIL ARABI|OSNtv YAHALA BIL ARABI|OSN YA HALA BIL ARABI|OSN TV YA HALA BIL ARABI|OSNtv YA HALA BIL ARABI	osn:OSNYahalaBilArabi.ae@SD
+saudi.1	saudi	SAUDI TV|SAUDI|SAUDI 1|AL SAUDIYA|SAUDIYA TV|KSA 1|السعودية|القناة السعودية	AE1:Saudi.HD.ae
+saudi.ekhbariya	saudi	AL EKHBARIYA|ALEKHBARIYA|SAUDI EKHBARIYA|SAUDI AL EKHBARIYA|الاخبارية|السعودية الاخبارية	AE1:Saudi.Al.Ekhbariya.HD.ae
+saudi.sbc	saudi	SBC|اس بي سي	AE1:SBC.HD.ae|elc:SBC.sa@SD
+saudi.thikrayat	saudi	THIKRAYAT|SAUDI THIKRAYAT|ذكريات	AE1:Saudi.Thikrayat.ae
+ksa.sports.1	saudi	KSA SPORTS 1|KSA SPORT 1|SAUDI SPORTS 1|السعودية الرياضية 1|الرياضية السعودية 1	osn:KSASports1.sa@SD
+ksa.sports.2	saudi	KSA SPORTS 2|KSA SPORT 2|SAUDI SPORTS 2|السعودية الرياضية 2|الرياضية السعودية 2	
+ksa.sports.3	saudi	KSA SPORTS 3|KSA SPORT 3|SAUDI SPORTS 3|السعودية الرياضية 3|الرياضية السعودية 3	
+ksa.sports.4	saudi	KSA SPORTS 4|KSA SPORT 4|SAUDI SPORTS 4|السعودية الرياضية 4|الرياضية السعودية 4	
+thmanyah.1	saudi	THMANYAH 1|THMANYAH SPORTS 1|THAMANYA 1|ثمانية 1|THMANYAH|ثمانية	
+thmanyah.2	saudi	THMANYAH 2|THMANYAH SPORTS 2|THAMANYA 2|ثمانية 2	
+thmanyah.3	saudi	THMANYAH 3|THMANYAH SPORTS 3|THAMANYA 3|ثمانية 3	
+thmanyah.4	saudi	THMANYAH 4|THMANYAH SPORTS 4|THAMANYA 4|ثمانية 4	
+saudi.quran	saudi	SAUDI QURAN|SAUDI QURAN TV|القران الكريم السعودية	
+saudi.sunnah	saudi	SAUDI SUNNAH|SAUDI SUNNA TV|السنة النبوية	
+rotana.khalijia	saudi	ROTANA KHALIJIA|ROTANA KHALEEJIAH|روتانا خليجية	AE1:Rotana.Khalijia.ae
+rotana.cinema.ksa	saudi	ROTANA CINEMA KSA|ROTANA CINEMA SAUDI|روتانا سينما السعودية	AE1:Rotana.Cinema.KSA.ae
+rotana.classic	saudi	ROTANA CLASSIC|روتانا كلاسيك	AE1:Rotana.Classic.ae
+rotana.drama	saudi	ROTANA DRAMA|روتانا دراما	AE1:Rotana.Drama.ae
+rotana.comedy	saudi	ROTANA COMEDY|روتانا كوميدي	AE1:en:.Rotana.Comedy.ae
+eg.1	egypt	AL OULA|EGYPT 1|MASR 1|ERTU 1|القناة الاولى المصرية|مصر الاولى	elc:ERTU1.eg@SD
+eg.masriyah	egypt	AL MASRIYAH|AL MASRIA|EGYPT SAT|المصرية	elc:AlMasriyah.eg@SD
+eg.dmc	egypt	DMC|دي ام سي	osn:DMC.eg@SD|AE1:DMC.ae
+eg.dmc.drama	egypt	DMC DRAMA|دي ام سي دراما	AE1:DMC.Drama.ae|elc:DMCDrama.eg@SD
+eg.cbc	egypt	CBC|سي بي سي	AE1:CBC.ae|elc:CBC.eg@SD
+eg.cbc.drama	egypt	CBC DRAMA|سي بي سي دراما	AE1:CBC.Drama.ae
+eg.cbc.sofra	egypt	CBC SOFRA|سي بي سي سفرة	AE1:CBC.Sofra.ae
+eg.extra.news	egypt	EXTRA NEWS|اكسترا نيوز	AE1:Extra.News.HD.ae
+eg.on.drama	egypt	ON DRAMA|اون دراما	elc:OnDrama.eg@SD
+eg.on	egypt	ON|ON E|ON TV|اون	elc:OnE.eg@SD
+eg.alhayat	egypt	AL HAYAT|AL HAYAT TV|AL HAYAH|الحياة	elc:AlhayatTV.eg@SD
+eg.alhayat.series	egypt	AL HAYAT SERIES|AL HAYAH MOSALSALAT|AL HAYAT MUSALSALAT|الحياة مسلسلات	AE1:Al.Hayah.Mosalsalat.ae
+eg.nahar	egypt	AL NAHAR|AL NAHAR TV|النهار	AE1:Al.Nahar.TV.ae|elc:AlNahar.eg@SD
+eg.nahar.drama	egypt	AL NAHAR DRAMA|النهار دراما	elc:AlNaharDrama.eg@SD
+eg.mehwar	egypt	AL MEHWAR|EL MEHWAR|المحور	AE1:El.Mehwar.HD.ae
+eg.sada	egypt	SADA EL BALAD|SADA EL BALAD 1|صدى البلد	AE1:Sada.El.Balad.ae|elc:SadaElbalad.eg@SD
+eg.sada.2	egypt	SADA EL BALAD 2|صدى البلد 2	AE1:Sada.El.Balad.2.ae
+eg.sada.drama	egypt	SADA EL BALAD DRAMA|صدى البلد دراما	AE1:Sada.El.Balad.Drama.ae
+eg.kahera	egypt	AL KAHERA WAL NAS|ALKAHERA WALNAS|CAIRO AND PEOPLE|القاهرة والناس	elc:AlKaheraWalNas.eg@SD
+eg.kahera.2	egypt	AL KAHERA WAL NAS 2|القاهرة والناس 2	AE1:Al.Kahera.Wal.Nas.2.ae
+eg.ten	egypt	TEN|TEN TV|تن	AE1:Ten.ae
+eg.maspero	egypt	MASPERO ZAMAN|ماسبيرو زمان	elc:MasperoZaman.eg@SD
+eg.nile.drama	egypt	NILE DRAMA|نايل دراما	elc:NileDrama.eg@SD
+eg.nile.cinema	egypt	NILE CINEMA|نايل سينما	AE1:Nile.Cinema.ae
+eg.nile.life	egypt	NILE LIFE|نايل لايف	AE1:Nile.Life.ae
+eg.nile.tv	egypt	NILE TV|NILE TV INTERNATIONAL|النيل الدولية	AE1:Nile.TV.ae
+eg.nile.sport	egypt	NILE SPORT|NILE SPORTS|النيل للرياضة	
+eg.nile.news	egypt	NILE NEWS|النيل للاخبار	
+eg.nile.comedy	egypt	NILE COMEDY|نايل كوميدي	
+eg.ontime.1	egypt	ON TIME SPORTS 1|ON TIME SPORT 1|ONTIME SPORTS 1|ON SPORT 1|ON SPORTS 1|اون سبورت 1|اون تايم سبورت 1|ON TIME SPORTS|ON SPORT	
+eg.ontime.2	egypt	ON TIME SPORTS 2|ON TIME SPORT 2|ONTIME SPORTS 2|ON SPORT 2|ON SPORTS 2|اون سبورت 2|اون تايم سبورت 2	
+eg.ontime.3	egypt	ON TIME SPORTS 3|ON TIME SPORT 3|ONTIME SPORTS 3|ON SPORT 3|ON SPORTS 3|اون سبورت 3|اون تايم سبورت 3	
+eg.alahly	egypt	AL AHLY TV|AL AHLY|قناة الاهلي|الاهلي	
+eg.zamalek	egypt	ZAMALEK TV|ZAMALEK|قناة الزمالك|الزمالك	
+eg.rotana.cinema	egypt	ROTANA CINEMA EGYPT|ROTANA CINEMA MASR|روتانا سينما مصر	AE1:Rotana.Cinema.Egypt.ae

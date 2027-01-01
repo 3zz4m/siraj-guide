@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels>
+  <channel site="shahid.mbc.net" site_id="387238" lang="ar" xmltv_id="mbc.1">mbc.1</channel>
+  <channel site="shahid.mbc.net" site_id="400917" lang="ar" xmltv_id="mbc.2">mbc.2</channel>
+  <channel site="shahid.mbc.net" site_id="409385" lang="ar" xmltv_id="mbc.3">mbc.3</channel>
+  <channel site="shahid.mbc.net" site_id="400919" lang="ar" xmltv_id="mbc.4">mbc.4</channel>
+  <channel site="shahid.mbc.net" site_id="387937" lang="ar" xmltv_id="mbc.5">mbc.5</channel>
+  <channel site="shahid.mbc.net" site_id="400921" lang="ar" xmltv_id="mbc.action">mbc.action</channel>
+  <channel site="shahid.mbc.net" site_id="400924" lang="ar" xmltv_id="mbc.max">mbc.max</channel>
+  <channel site="shahid.mbc.net" site_id="409387" lang="ar" xmltv_id="mbc.bollywood">mbc.bollywood</channel>
+  <channel site="shahid.mbc.net" site_id="387251" lang="ar" xmltv_id="mbc.drama">mbc.drama</channel>
+  <channel site="shahid.mbc.net" site_id="387296" lang="ar" xmltv_id="mbc.plus.drama">mbc.plus.drama</channel>
+  <channel site="shahid.mbc.net" site_id="387290" lang="ar" xmltv_id="mbc.masr.1">mbc.masr.1</channel>
+  <channel site="shahid.mbc.net" site_id="387293" lang="ar" xmltv_id="mbc.masr.2">mbc.masr.2</channel>
+  <channel site="shahid.mbc.net" site_id="49923122575716" lang="ar" xmltv_id="mbc.masr.drama">mbc.masr.drama</channel>
+  <channel site="shahid.mbc.net" site_id="387294" lang="ar" xmltv_id="mbc.iraq">mbc.iraq</channel>
+  <channel site="shahid.mbc.net" site_id="418308" lang="ar" xmltv_id="mbc.persia">mbc.persia</channel>
+  <channel site="shahid.mbc.net" site_id="387286" lang="ar" xmltv_id="alarabiya">alarabiya</channel>
+  <channel site="shahid.mbc.net" site_id="1003218" lang="ar" xmltv_id="alarabiya.business">alarabiya.business</channel>
+  <channel site="shahid.mbc.net" site_id="387288" lang="ar" xmltv_id="alhadath">alhadath</channel>
+  <channel site="shahid.mbc.net" site_id="963543" lang="ar" xmltv_id="shahid.tash">shahid.tash</channel>
+  <channel site="shahid.mbc.net" site_id="969745" lang="ar" xmltv_id="shahid.nasser">shahid.nasser</channel>
+  <channel site="shahid.mbc.net" site_id="976272" lang="ar" xmltv_id="shahid.kabeer">shahid.kabeer</channel>
+  <channel site="shahid.mbc.net" site_id="977946" lang="ar" xmltv_id="shahid.asouf">shahid.asouf</channel>
+  <channel site="shahid.mbc.net" site_id="983124" lang="ar" xmltv_id="shahid.masrah.masr">shahid.masrah.masr</channel>
+  <channel site="shahid.mbc.net" site_id="992538" lang="ar" xmltv_id="shahid.leba">shahid.leba</channel>
+  <channel site="shahid.mbc.net" site_id="49923766677799" lang="ar" xmltv_id="shahid.jak">shahid.jak</channel>
+  <channel site="shahid.mbc.net" site_id="989622" lang="ar" xmltv_id="shahid.aflam">shahid.aflam</channel>
+  <channel site="shahid.mbc.net" site_id="862837" lang="ar" xmltv_id="shahid.asharq">shahid.asharq</channel>
+  <channel site="shahid.mbc.net" site_id="1001845" lang="ar" xmltv_id="shahid.asharq.discovery">shahid.asharq.discovery</channel>
+  <channel site="shahid.mbc.net" site_id="997605" lang="ar" xmltv_id="shahid.asharq.doc">shahid.asharq.doc</channel>
+  <channel site="shahid.mbc.net" site_id="975435" lang="ar" xmltv_id="shahid.bab">shahid.bab</channel>
+  <channel site="shahid.mbc.net" site_id="49923172215352" lang="ar" xmltv_id="shahid.fairuz">shahid.fairuz</channel>
+  <channel site="shahid.mbc.net" site_id="988045" lang="ar" xmltv_id="shahid.maraya">shahid.maraya</channel>
+  <channel site="shahid.mbc.net" site_id="986064" lang="ar" xmltv_id="shahid.movies.action">shahid.movies.action</channel>
+  <channel site="shahid.mbc.net" site_id="986069" lang="ar" xmltv_id="shahid.movies.thriller">shahid.movies.thriller</channel>
+  <channel site="shahid.mbc.net" site_id="49923172117967" lang="ar" xmltv_id="shahid.rabeh">shahid.rabeh</channel>
+  <channel site="shahid.mbc.net" site_id="49923781913188" lang="ar" xmltv_id="shahid.awsn">shahid.awsn</channel>
+  <channel site="shahid.mbc.net" site_id="400917" lang="en" xmltv_id="check.mbc.2">check.mbc.2</channel>
+  <channel site="shahid.mbc.net" site_id="400924" lang="en" xmltv_id="check.mbc.max">check.mbc.max</channel>
+  <channel site="shahid.mbc.net" site_id="400921" lang="en" xmltv_id="check.mbc.action">check.mbc.action</channel>
+</channels>

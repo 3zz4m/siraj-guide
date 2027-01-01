@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels>
+  <channel site="elcinema.com" site_id="1297" lang="en" xmltv_id="saudi.sbc">saudi.sbc</channel>
+  <channel site="elcinema.com" site_id="1101" lang="ar" xmltv_id="eg.1">eg.1</channel>
+  <channel site="elcinema.com" site_id="1119" lang="ar" xmltv_id="eg.masriyah">eg.masriyah</channel>
+  <channel site="elcinema.com" site_id="1292" lang="ar" xmltv_id="eg.dmc.drama">eg.dmc.drama</channel>
+  <channel site="elcinema.com" site_id="1198" lang="ar" xmltv_id="eg.cbc">eg.cbc</channel>
+  <channel site="elcinema.com" site_id="1134" lang="ar" xmltv_id="eg.on.drama">eg.on.drama</channel>
+  <channel site="elcinema.com" site_id="1137" lang="ar" xmltv_id="eg.alhayat">eg.alhayat</channel>
+  <channel site="elcinema.com" site_id="1193" lang="ar" xmltv_id="eg.nahar">eg.nahar</channel>
+  <channel site="elcinema.com" site_id="1223" lang="ar" xmltv_id="eg.nahar.drama">eg.nahar.drama</channel>
+  <channel site="elcinema.com" site_id="1226" lang="ar" xmltv_id="eg.sada">eg.sada</channel>
+  <channel site="elcinema.com" site_id="1174" lang="ar" xmltv_id="eg.kahera">eg.kahera</channel>
+  <channel site="elcinema.com" site_id="1336" lang="ar" xmltv_id="eg.maspero">eg.maspero</channel>
+  <channel site="elcinema.com" site_id="1156" lang="ar" xmltv_id="eg.nile.drama">eg.nile.drama</channel>
+  <channel site="elcinema.com" site_id="1128" lang="en" xmltv_id="check.mbc.2">check.mbc.2</channel>
+  <channel site="elcinema.com" site_id="1132" lang="en" xmltv_id="check.mbc.max">check.mbc.max</channel>
+  <channel site="elcinema.com" site_id="1130" lang="en" xmltv_id="check.mbc.action">check.mbc.action</channel>
+  <channel site="elcinema.com" site_id="1203" lang="ar" xmltv_id="eg.on">eg.on</channel>
+</channels>

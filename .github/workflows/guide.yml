@@ -1,0 +1,48 @@
+name: Build the TV guide
+on:
+  schedule:
+    - cron: '37 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: guide
+  cancel-in-progress: false
+jobs:
+  guide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: iptv-org/epg
+          path: epg
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install the grabbers
+        working-directory: epg
+        run: npm ci
+      # A site that fails costs only its own channels: they keep their last good schedule.
+      - name: Fetch the schedules
+        working-directory: epg
+        env:
+          TZ: UTC
+        run: |
+          mkdir -p ../grab
+          (cd .. && python3 build.py channels)
+          grab() { timeout 600 npm run grab --- --channels="../channels/$1.channels.xml" --output="../grab/$1.xml" --days=4 --maxConnections="$2" || echo "::warning::$1 failed"; }
+          grab bein.com 5
+          grab osn.com 2
+          grab shahid.mbc.net 5
+          grab elcinema.com 3
+      - name: Join and check
+        run: python3 build.py join
+      - name: Publish
+        run: |
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add guide.xml.gz report.md
+          git diff --cached --quiet || { git commit -m "Guide of $(date -u +%F)"; git push; }

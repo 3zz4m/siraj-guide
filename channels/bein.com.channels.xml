@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels>
+  <channel site="bein.com" site_id="sports#1" lang="en" xmltv_id="bein.sports.1">bein.sports.1</channel>
+  <channel site="bein.com" site_id="sports#2" lang="en" xmltv_id="bein.sports.2">bein.sports.2</channel>
+  <channel site="bein.com" site_id="sports#3" lang="en" xmltv_id="bein.sports.3">bein.sports.3</channel>
+  <channel site="bein.com" site_id="sports#4" lang="en" xmltv_id="bein.sports.4">bein.sports.4</channel>
+  <channel site="bein.com" site_id="sports#5" lang="en" xmltv_id="bein.sports.5">bein.sports.5</channel>
+  <channel site="bein.com" site_id="sports#6" lang="en" xmltv_id="bein.sports.6">bein.sports.6</channel>
+  <channel site="bein.com" site_id="sports#7" lang="en" xmltv_id="bein.sports.7">bein.sports.7</channel>
+  <channel site="bein.com" site_id="sports#8" lang="en" xmltv_id="bein.sports.8">bein.sports.8</channel>
+  <channel site="bein.com" site_id="sports#9" lang="en" xmltv_id="bein.sports.9">bein.sports.9</channel>
+  <channel site="bein.com" site_id="sports#12" lang="en" xmltv_id="bein.sports.en.1">bein.sports.en.1</channel>
+  <channel site="bein.com" site_id="sports#13" lang="en" xmltv_id="bein.sports.en.2">bein.sports.en.2</channel>
+  <channel site="bein.com" site_id="sports#14" lang="en" xmltv_id="bein.sports.fr.1">bein.sports.fr.1</channel>
+  <channel site="bein.com" site_id="sports#15" lang="en" xmltv_id="bein.sports.fr.2">bein.sports.fr.2</channel>
+  <channel site="bein.com" site_id="sports#10" lang="en" xmltv_id="bein.sports.news">bein.sports.news</channel>
+  <channel site="bein.com" site_id="entertainment#1" lang="en" xmltv_id="bein.movies.1">bein.movies.1</channel>
+  <channel site="bein.com" site_id="entertainment#2" lang="en" xmltv_id="bein.movies.2">bein.movies.2</channel>
+  <channel site="bein.com" site_id="entertainment#3" lang="en" xmltv_id="bein.movies.3">bein.movies.3</channel>
+  <channel site="bein.com" site_id="entertainment#4" lang="en" xmltv_id="bein.movies.4">bein.movies.4</channel>
+  <channel site="bein.com" site_id="entertainment#9" lang="en" xmltv_id="bein.series.1">bein.series.1</channel>
+  <channel site="bein.com" site_id="entertainment#10" lang="en" xmltv_id="bein.series.2">bein.series.2</channel>
+  <channel site="bein.com" site_id="entertainment#11" lang="en" xmltv_id="bein.drama">bein.drama</channel>
+  <channel site="bein.com" site_id="entertainment#12" lang="en" xmltv_id="bein.gourmet">bein.gourmet</channel>
+  <channel site="bein.com" site_id="entertainment#29" lang="en" xmltv_id="bein.junior">bein.junior</channel>
+  <channel site="bein.com" site_id="entertainment#25" lang="en" xmltv_id="baraem">baraem</channel>
+  <channel site="bein.com" site_id="entertainment#30" lang="en" xmltv_id="jeem">jeem</channel>
+  <channel site="bein.com" site_id="entertainment#17" lang="en" xmltv_id="fatafeat">fatafeat</channel>
+  <channel site="bein.com" site_id="entertainment#7" lang="en" xmltv_id="star.action">star.action</channel>
+  <channel site="bein.com" site_id="entertainment#16" lang="en" xmltv_id="star.world">star.world</channel>
+  <channel site="bein.com" site_id="sports#33" lang="en" xmltv_id="alkass.1">alkass.1</channel>
+  <channel site="bein.com" site_id="sports#34" lang="en" xmltv_id="alkass.2">alkass.2</channel>
+  <channel site="bein.com" site_id="sports#35" lang="en" xmltv_id="alkass.3">alkass.3</channel>
+  <channel site="bein.com" site_id="sports#36" lang="en" xmltv_id="alkass.4">alkass.4</channel>
+  <channel site="bein.com" site_id="sports#37" lang="en" xmltv_id="alkass.5">alkass.5</channel>
+  <channel site="bein.com" site_id="sports#38" lang="en" xmltv_id="alkass.6">alkass.6</channel>
+  <channel site="bein.com" site_id="sports#39" lang="en" xmltv_id="alkass.7">alkass.7</channel>
+</channels>

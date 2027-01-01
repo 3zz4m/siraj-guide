@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels>
+  <channel site="osn.com" site_id="4510" lang="en" xmltv_id="fatafeat">fatafeat</channel>
+  <channel site="osn.com" site_id="9908" lang="en" xmltv_id="mbc.1">mbc.1</channel>
+  <channel site="osn.com" site_id="9971" lang="en" xmltv_id="mbc.3">mbc.3</channel>
+  <channel site="osn.com" site_id="9995" lang="en" xmltv_id="mbc.5">mbc.5</channel>
+  <channel site="osn.com" site_id="9976" lang="en" xmltv_id="mbc.drama">mbc.drama</channel>
+  <channel site="osn.com" site_id="9699" lang="en" xmltv_id="mbc.plus.drama">mbc.plus.drama</channel>
+  <channel site="osn.com" site_id="9933" lang="en" xmltv_id="mbc.masr.1">mbc.masr.1</channel>
+  <channel site="osn.com" site_id="9297" lang="en" xmltv_id="mbc.masr.2">mbc.masr.2</channel>
+  <channel site="osn.com" site_id="9245" lang="en" xmltv_id="mbc.iraq">mbc.iraq</channel>
+  <channel site="osn.com" site_id="411" lang="en" xmltv_id="mbc.mood">mbc.mood</channel>
+  <channel site="osn.com" site_id="9970" lang="en" xmltv_id="alarabiya">alarabiya</channel>
+  <channel site="osn.com" site_id="9910" lang="en" xmltv_id="alhadath">alhadath</channel>
+  <channel site="osn.com" site_id="204" lang="en" xmltv_id="osn.one">osn.one</channel>
+  <channel site="osn.com" site_id="307" lang="en" xmltv_id="osn.crime">osn.crime</channel>
+  <channel site="osn.com" site_id="314" lang="en" xmltv_id="osn.documentary">osn.documentary</channel>
+  <channel site="osn.com" site_id="4502" lang="en" xmltv_id="osn.now">osn.now</channel>
+  <channel site="osn.com" site_id="5672" lang="en" xmltv_id="osn.popup">osn.popup</channel>
+  <channel site="osn.com" site_id="4508" lang="en" xmltv_id="osn.comedy">osn.comedy</channel>
+  <channel site="osn.com" site_id="4506" lang="en" xmltv_id="osn.kids">osn.kids</channel>
+  <channel site="osn.com" site_id="4501" lang="en" xmltv_id="osn.mezze">osn.mezze</channel>
+  <channel site="osn.com" site_id="302" lang="en" xmltv_id="osn.movies.action">osn.movies.action</channel>
+  <channel site="osn.com" site_id="4503" lang="en" xmltv_id="osn.movies.hollywood">osn.movies.hollywood</channel>
+  <channel site="osn.com" site_id="301" lang="en" xmltv_id="osn.movies.premiere">osn.movies.premiere</channel>
+  <channel site="osn.com" site_id="304" lang="en" xmltv_id="osn.showcase">osn.showcase</channel>
+  <channel site="osn.com" site_id="208" lang="en" xmltv_id="osn.showcase.classics">osn.showcase.classics</channel>
+  <channel site="osn.com" site_id="4509" lang="en" xmltv_id="osn.yahala">osn.yahala</channel>
+  <channel site="osn.com" site_id="306" lang="en" xmltv_id="osn.yahala.aflam">osn.yahala.aflam</channel>
+  <channel site="osn.com" site_id="309" lang="en" xmltv_id="osn.yahala.bilarabi">osn.yahala.bilarabi</channel>
+  <channel site="osn.com" site_id="9961" lang="en" xmltv_id="ksa.sports.1">ksa.sports.1</channel>
+  <channel site="osn.com" site_id="9085" lang="en" xmltv_id="eg.dmc">eg.dmc</channel>
+</channels>
