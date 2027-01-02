@@ -1,6 +1,6 @@
 # Coverage
 
-Built 2027-01-01 19:16 UTC
+Built 2027-01-02 09:39 UTC
 
 | Group | With a guide | Of |
 |---|---|---|
@@ -12,7 +12,7 @@ Built 2027-01-01 19:16 UTC
 | saudi | 10 | 19 |
 | egypt | 27 | 35 |
 
-- elcinema.com: measured -300 minutes off and corrected
+- elcinema.com: its clock could not be checked today, so it was not used
 
 | Channel | Guide | Source or reason |
 |---|---|---|
@@ -123,29 +123,29 @@ Built 2027-01-01 19:16 UTC
 | ROTANA CLASSIC | yes | AE1 |
 | ROTANA DRAMA | yes | AE1 |
 | ROTANA COMEDY | yes | AE1 |
-| AL OULA | yes | elc |
-| AL MASRIYAH | yes | elc |
+| AL OULA | yes | last good schedule kept |
+| AL MASRIYAH | yes | last good schedule kept |
 | DMC | yes | osn |
 | DMC DRAMA | yes | AE1 |
 | CBC | yes | AE1 |
 | CBC DRAMA | yes | AE1 |
 | CBC SOFRA | yes | AE1 |
 | EXTRA NEWS | yes | AE1 |
-| ON DRAMA | yes | elc |
-| ON | yes | elc |
-| AL HAYAT | yes | elc |
+| ON DRAMA | yes | last good schedule kept |
+| ON | yes | last good schedule kept |
+| AL HAYAT | yes | last good schedule kept |
 | AL HAYAT SERIES | yes | AE1 |
 | AL NAHAR | yes | AE1 |
-| AL NAHAR DRAMA | yes | elc |
+| AL NAHAR DRAMA | yes | last good schedule kept |
 | AL MEHWAR | yes | AE1 |
 | SADA EL BALAD | yes | AE1 |
 | SADA EL BALAD 2 | yes | AE1 |
 | SADA EL BALAD DRAMA | yes | AE1 |
-| AL KAHERA WAL NAS | yes | elc |
+| AL KAHERA WAL NAS | yes | last good schedule kept |
 | AL KAHERA WAL NAS 2 | yes | AE1 |
 | TEN | yes | AE1 |
-| MASPERO ZAMAN | yes | elc |
-| NILE DRAMA | yes | elc |
+| MASPERO ZAMAN | yes | last good schedule kept |
+| NILE DRAMA | yes | last good schedule kept |
 | NILE CINEMA | yes | AE1 |
 | NILE LIFE | yes | AE1 |
 | NILE TV | yes | AE1 |
